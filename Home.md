@@ -1,5 +1,5 @@
 # Student Name: Haydn Roberts
-## Student ID: {22044163}
+## Student ID: 22044163
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
 
